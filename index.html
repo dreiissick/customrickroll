@@ -7,6 +7,10 @@
     <title></title>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         html, body {
             margin: 0;
             width: 100%;
@@ -25,16 +29,28 @@
 </head>
 
 <body>
-    <video
-        id="video"
-        autoplay
-        muted
-        loop
-        playsinline
-        controls
-    >
-        <source src="video.mp4" type="video/mp4">
-    </video>
+
+<video
+    id="video"
+    autoplay
+    muted
+    playsinline
+    loop
+>
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<script>
+    const video = document.getElementById("video");
+
+    video.addEventListener("click", () => {
+        video.muted = false;
+        video.play();
+    });
+</script>
+
+</body>
+</html>    </video>
 
     <script>
         const video = document.getElementById("video");
